@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 24px;
+}
+
+#invoice-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin: 32px;
+}
+
+.invoice-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 24px 32px;
+    min-width: 280px;
+    max-width: 340px;
+    transition: box-shadow 0.2s;
+}
+
+    .invoice-card:hover {
+        box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    }
+
+.invoice-title {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    color: #2d3a4b;
+}
+
+.invoice-field {
+    margin-bottom: 6px;
+}
+
+.invoice-label {
+    font-weight: bold;
+    color: #555;
+}
+
+.invoice-value {
+    color: #222;
+}
+    text-align: cetner;
+}
